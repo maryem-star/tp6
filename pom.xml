@@ -44,12 +44,14 @@
 			<scope>runtime</scope>
 			<optional>true</optional>
 		</dependency>
-		<!-- Boot 3.x uses this artifact (not mysql:mysql-connector-java) -->
+
+		<!-- H2 à la place de MySQL -->
 		<dependency>
-			<groupId>com.mysql</groupId>
-			<artifactId>mysql-connector-j</artifactId>
+			<groupId>com.h2database</groupId>
+			<artifactId>h2</artifactId>
 			<scope>runtime</scope>
 		</dependency>
+
 		<dependency>
 			<groupId>org.projectlombok</groupId>
 			<artifactId>lombok</artifactId>
@@ -110,5 +112,4 @@
 			</plugin>
 		</plugins>
 	</build>
-
 </project>
